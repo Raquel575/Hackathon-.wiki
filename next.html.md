@@ -16,6 +16,7 @@
         <a href="amelia.html">Click Me!</a>
         <h2>Frida Kahlo</h2>
         <a href="frida.html">Click Me!</a>
+<a href="index.html">Back</a>
     </main>
   </body>
 </html>
